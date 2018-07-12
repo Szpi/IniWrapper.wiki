@@ -24,3 +24,12 @@ public class AttributeTestConfiguration
    public string TestString { get; set; }       
 }
 ```
+## IniIgnore
+If you don't want to save / load property from ini file you can use IniIgnore attribute as shown below.
+```csharp
+public class IgnoreAttributeTestConfiguration
+{
+   [IniIgnore]
+   public string TestString { get; set; }
+}
+```
