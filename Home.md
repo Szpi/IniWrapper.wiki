@@ -1,1 +1,1 @@
-Welcome to the IniWrapper wiki! Site under construction :).
+Welcome to the IniWrapper wiki! Wiki under construction :).
