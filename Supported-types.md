@@ -5,7 +5,7 @@ IniWrapper supports types (it is checked in tests):
 - IDictionary
 - strings
 - nullable types
-- one depth on complex types ( custom class / struct)
+- complex types ( custom class / struct)
 
 No supported:
 - IEnumerable of complex types
