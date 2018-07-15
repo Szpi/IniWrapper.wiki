@@ -6,7 +6,7 @@ public struct TestConfiguration
    public List<int> TestIntList { get; set; }
 }
 ```
-IniWrapper will call IIniParser with following ini parameters Section:TestConfiguration, Key: TestString, Value : value in TestString
+IniWrapper will call IIniParser with following ini parameters Section : TestConfiguration, Key : TestString, Value : value in TestString
 property.
 
 Overall rules:
@@ -32,4 +32,4 @@ public struct TestConfiguration
    public List<int> TestIntList { get; set; }
 }
 ```
-IniWrapper will call IIniParser with following ini parameters Section:TestConfiguration, Key: TestString, Value : value in TestString. It will be the same as writing / reading directly TestConfiguration class.
+IniWrapper will call IIniParser with following ini parameters Section : TestConfiguration, Key : TestString, Value : value in TestString. It will be the same as writing / reading directly TestConfiguration class.
