@@ -3,6 +3,8 @@ IniWrapper uses reflection to bind value read from ini file to provided model. T
 
 It's really easy to use. No more magic strings and operating on Dictionaries.
 
+Code example:
+
 ```csharp
 var loadedIniConfiguration = iniWrapper.LoadConfiguration<TestConfiguration>();
 iniWrapper.SaveConfiguration(new TestConfiguration());
