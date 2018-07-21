@@ -43,11 +43,11 @@ var iniWrapper = new IniWrapperFactory().Create(inisettings, iniParser);
 ## MissingFileWhenLoadingHandling
  Configuration of handling situation when file is missing or FilePath is not set.
 * ForceLoad
-*  Library will not check if file exists. It will always try to load from file.
+  * Library will not check if file exists. It will always try to load from file.
 * DoNotLoad
-*   If file is missing library will return instance of given configuration class. It won't neither write nor read anything from file.
+  * If file is missing library will return instance of given configuration class. It won't neither write nor read anything from file.
 * CreateWithDefaultValues
- * If file is missing library will create instance of given configuration class save it to file and return instance.
+  * If file is missing library will create instance of given configuration class save it to file and return instance.
  Note: FilePath has to be set.
  
 ## IniFilePath 
