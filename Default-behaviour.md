@@ -1,9 +1,9 @@
 ## Default Behavior 
-- By default IniWrapper check if ini file exists and if it doesn't library creates it with default values of given configuration class.
+- By default IniWrapper force loading and does not check if file exits.
 - Library by default replace null values with empty string while saving
 - For null complex data type library creates instance of it and save it's default values and apply above rules
 
-**Note: In next release Settings will be introduced to configure behavior of library**
+**Note: See also [Settings section](https://github.com/Szpi/IniWrapper/wiki/Settings)**
 
 ## Default values
 
