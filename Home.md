@@ -6,8 +6,10 @@ It's really easy to use. No more magic strings and operating on Dictionaries.
 Code example:
 
 ```csharp
-var loadedIniConfiguration = iniWrapper.LoadConfiguration<TestConfiguration>();
+var iniWrapperFactory = new IniWrapperFactory();
+var iniWrapper = iniWrapperFactory.CreateWithDefaultIniParser();
+iniWrapper.LoadConfiguration<TestConfiguration>();
 iniWrapper.SaveConfiguration(new TestConfiguration());
 ```
-
+If you found any bug or come with idea  how to make this library better feel free to raise an issue.
 
