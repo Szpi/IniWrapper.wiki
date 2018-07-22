@@ -3,7 +3,7 @@
 You can use custom IniParser class by passing it in Create Method in IniWrapperFactory class. Then call LoadConfiguration method with class that IniWrapper should discover and bind values.
 ``` csharp
     var iniWrapperFactory = new IniWrapperFactory();
-    var iniWrapper = iniWrapperFactory.Create("test.ini", new CustomIniParser());
+    var iniWrapper = iniWrapperFactory.Create(new CustomIniParser());
     
     var loadedIniConfiguration = iniWrapper.LoadConfiguration<TestConfiguration>();
 ```
@@ -11,7 +11,10 @@ You can use custom IniParser class by passing it in Create Method in IniWrapperF
 If you want to use default IniParser you can call CreateWithDefaultIniParser method. By doing this library will create IniParser that wraps Windows C++ methods from kernel. For more information see Microsoft documentation for WritePrivateProfileString, GetPrivateProfileString and GetPrivateProfileSection and  [IniParser.cs](https://github.com/Szpi/IniWrapper/blob/master/IniWrapper/IniWrapper/ParserWrapper/IniParser.cs).
 ``` csharp
 var iniWrapperFactory = new IniWrapperFactory();;
-var iniWrapper = iniWrapperFactory.CreateWithDefaultIniParser("test.ini");
+var iniWrapper = iniWrapperFactory.CreateWithDefaultIniParser(x =>
+{
+    x.IniFilePath = "test.ini";
+});
 
 var loadedIniConfiguration = iniWrapper.LoadConfiguration<TestConfiguration>();
 ```
@@ -25,7 +28,10 @@ var iniWrapper = iniWrapperFactory.CreateWithDefaultIniWrapper("test.ini");
 To save configuration just call Save method and pass configuration class.
 ``` csharp
 var iniWrapperFactory = new IniWrapperFactory();
-var iniWrapper = iniWrapperFactory.CreateWithDefaultIniParser("test.ini");
+var iniWrapper = iniWrapperFactory.CreateWithDefaultIniParser(x =>
+{
+    x.IniFilePath = "test.ini";
+});
 
 iniWrapper.SaveConfiguration(new TestConfiguration());
 ```
