@@ -7,7 +7,7 @@ Code example:
 
 ```csharp
 var iniWrapperFactory = new IniWrapperFactory();
-var iniWrapper = iniWrapperFactory..CreateWithDefaultIniParser(x =>
+var iniWrapper = iniWrapperFactory.CreateWithDefaultIniParser(x =>
 {
   x.IniFilePath = "test.ini";
 }
