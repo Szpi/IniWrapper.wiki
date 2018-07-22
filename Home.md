@@ -10,7 +10,7 @@ var iniWrapperFactory = new IniWrapperFactory();
 var iniWrapper = iniWrapperFactory.CreateWithDefaultIniParser(x =>
 {
   x.IniFilePath = "test.ini";
-}
+};
 iniWrapper.LoadConfiguration<TestConfiguration>();
 iniWrapper.SaveConfiguration(new TestConfiguration());
 ```
