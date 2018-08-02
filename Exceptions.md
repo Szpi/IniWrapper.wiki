@@ -1,5 +1,5 @@
-## CollectionOfCopmexTypeException
-When given configuration class contains not empty IEnumerable or IDictionary of complex type library throws CollectionOfCopmexTypeException.
+## CollectionOfComplexTypeException 
+When given configuration class contains not empty IEnumerable or IDictionary of complex type library throws CollectionOfComplexTypeException.
 Examples:
 ```csharp
 public class KeyInDictionaryOfComplexDataConfiguration
