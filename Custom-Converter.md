@@ -1,5 +1,5 @@
 # Introduction
-If you need special behaviour of parsing / reading property from configuration class you can implement [IIniConverter](https://github.com/Szpi/IniWrapper/blob/ComplexTypeSupport/IniWrapper/IniWrapper/Converters/IIniConverter.cs) and use IniConverter Attribute. Library will call ParseReadValue when reading from ini file and FormatToWrite when saving.
+If you need special behaviour of parsing / reading property from configuration class you can implement [IIniConverter](https://github.com/Szpi/IniWrapper/blob/master/IniWrapper/IniWrapper/Converters/IIniConverter.cs) and use IniConverter Attribute. Library will call ParseReadValue when reading from ini file and FormatToWrite when saving.
 
 Example:
 
