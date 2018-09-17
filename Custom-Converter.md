@@ -3,7 +3,7 @@ If you need special behaviour of parsing / reading property from configuration c
 
 Example:
 
-For configuration and converter implementation.
+Configuration class and converter implementation:
 
 ``` csharp
 public class BoolBinaryConverterConfiguration
