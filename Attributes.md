@@ -33,3 +33,12 @@ public class IgnoreAttributeTestConfiguration
    public string TestString { get; set; }
 }
 ```
+## CustomConverter
+If you want to specify custom behaviour you can use IniConverter attribute and implement your own converter. For more information please go to [Custom Converter](https://github.com/Szpi/IniWrapper/wiki/Custom-Converter)
+```csharp
+public class BoolBinaryConverterConfiguration
+{
+   [IniConverter(typeof(BoolBinaryConverter))]
+   public bool TestBool { get; set; }
+}
+```
