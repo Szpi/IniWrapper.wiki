@@ -32,6 +32,16 @@ public class BoolBinaryConverter : IIniConverter
     }
 }
 ```
+## Custom converter constructor parameters
+You can pass CustomConverter parameters via IniConverter's property ConverterParameters. See example below.
+```csharp
+public class IniConverterWithConstructorParameters
+{
+    [IniConverter(typeof(CustomIniConverterWithConstructor), new object[] { "Argument", 10 })]
+    public TestEnum TestEnum { get; set; }
+}
+```
+
 ## FormatToWrite
 Method should return IniValue that will be written to ini file. If IniValue.Value is null library doesn't invoke Write method on IIniParser.
 
