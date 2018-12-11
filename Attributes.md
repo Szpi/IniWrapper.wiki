@@ -42,3 +42,12 @@ public class BoolBinaryConverterConfiguration
    public bool TestBool { get; set; }
 }
 ```
+## IniConstructor
+If you have immutable configuration class or class without default parameterless constructor you have to use IniConstructorAttribute to tell framework which constructor to use when creating instance of this class. You can find more information in section [].
+```csharp
+[IniConstructor]
+public ImmutableListOfComplexDataConfiguration(IEnumerable<ImmutableConfiguration> testConfigurations)
+{
+    TestConfigurations = testConfigurations;
+}
+```
