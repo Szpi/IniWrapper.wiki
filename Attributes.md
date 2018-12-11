@@ -43,7 +43,12 @@ public class BoolBinaryConverterConfiguration
 }
 ```
 ## IniConstructor
-If you have immutable configuration class or class without default parameterless constructor you have to use IniConstructorAttribute to tell framework which constructor to use when creating instance of this class. You can find more information in [Immutable config section](https://github.com/Szpi/IniWrapper/wiki/Immutable-config).
+If you have:
+* immutable configuration class or
+* class without default parameterless constructor or
+* want to use specific constructor
+you can use IniConstructorAttribute to tell framework which constructor to use when creating instance of this class. You can find more information in [Immutable config section](https://github.com/Szpi/IniWrapper/wiki/Immutable-config).
+
 ```csharp
 public class ImmutableListOfComplexDataConfiguration
 {
