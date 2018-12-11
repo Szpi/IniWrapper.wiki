@@ -1,7 +1,7 @@
 ## Default Behavior 
 - By default IniWrapper force loading and does not check if file exits.
 - Library by default replace null values with empty string while saving
-- For null complex data type library creates instance of it and save it's default values and apply above rules
+- For null complex data type library creates instance of it and save it's default values and apply above rules for each property / field it has
 
 **Note: See also [Settings section](https://github.com/Szpi/IniWrapper/wiki/Settings)**
 
