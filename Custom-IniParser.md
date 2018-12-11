@@ -1,4 +1,4 @@
-If you want to use custom IniParser just call Create method on IniWrapperFactory and pass IIniWrapper interface.
+If you want to use custom IniParser just call Create method on IniWrapperFactory and pass IIniParser interface.
 
 ```csharp
 var iniWrapperFactory = new IniWrapperFactory();
