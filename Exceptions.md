@@ -1,15 +1,10 @@
 ## CollectionOfComplexTypeException 
-When given configuration class contains not empty IEnumerable or IDictionary of complex type library throws CollectionOfComplexTypeException.
+When given configuration class contains not empty IDictionary of complex type library throws CollectionOfComplexTypeException.
 Examples:
 ```csharp
 public class KeyInDictionaryOfComplexDataConfiguration
 {
     public Dictionary<TestConfiguration, int> ComplexDictionary { get; set; };
-}
-
-public class ListOfComplexDataConfiguration
-{
-    public IEnumerable<TestConfiguration> TestConfigurations { get; set; };
 }
 ```
 ## IniWrongFormatException
