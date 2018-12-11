@@ -1,6 +1,6 @@
 ## CollectionOfComplexTypeException 
 When given configuration class contains not empty IDictionary of complex type library throws CollectionOfComplexTypeException.
-Examples:
+For examples:
 ```csharp
 public class KeyInDictionaryOfComplexDataConfiguration
 {
