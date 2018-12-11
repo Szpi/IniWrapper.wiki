@@ -1,7 +1,7 @@
 ## Default Behavior 
 - By default IniWrapper force loading and does not check if file exits.
 - Library by default replace null values with empty string while saving
-- For null complex data type library creates instance of it and save it's default values and apply above rules for each property / field it has
+- For null complex data type library creates instance of it and save it's default values and apply above rules for each property / field it has.
 
 **Note: See also [Settings section](https://github.com/Szpi/IniWrapper/wiki/Settings)**
 
@@ -19,7 +19,7 @@ public class DefaultValuesConfiguration
 
 ## Null values in collections
 
-For collections (IEnumerable and IDictionary) library skips null values when saving .
+For collections (IEnumerable and IDictionary) library skips null values while saving.
 
 Example see [tests](https://github.com/Szpi/IniWrapper/blob/master/IniWrapper/IniWrapper.IntegrationTests/Main/Save/Properties/IniWrapperDictionaryWithNullsTests.cs):
 For given class member
