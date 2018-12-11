@@ -42,3 +42,6 @@ TestStringList = new List<string>()
 }
 ```
 Library writes a,b,c,d,f.
+
+## Enums
+Enums are by default written / read as int. You can change this behaviour by specifying EnumStringConverter. More information you can find in (Custom Converter section)[https://github.com/Szpi/IniWrapper/wiki/Custom-Converter].
