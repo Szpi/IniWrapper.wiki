@@ -68,11 +68,11 @@ var config = new TestConfiguration()
 Library will write to file "a*b*c*d*f".
 ```
 ## NullValueHandling 
-- Ignore
-Null values will be not written.
-- ReplaceWithEmptyString
-Null values will be replaced with empty string, for complex types library will create instance of it and write it.
+* Ignore
+  * Null values will be not written.
+* ReplaceWithEmptyString
+  * Null values will be replaced with empty string, for complex types library will create instance of it and write it.
 
 ## DefaultIniWrapperBufferSize 
-When using CreateWithDefaultIniParser you can specify buffer size that this class uses see more in [IniParser.cs](https://github.com/Szpi/IniWrapper/blob/master/IniWrapper/IniWrapper/ParserWrapper/IniParser.cs)
+When using CreateWithDefaultIniParser you can specify buffer size that this class uses while reading from file. Only valid when default IIniparser is used. see more in [IniParser.cs](https://github.com/Szpi/IniWrapper/blob/master/IniWrapper/IniWrapper/ParserWrapper/IniParser.cs)
 
