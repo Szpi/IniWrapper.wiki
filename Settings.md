@@ -51,7 +51,7 @@ var iniWrapper = new IniWrapperFactory().Create(inisettings, iniParser);
  Note: IniFilePath has to be set.
  
 ## IniFilePath 
-Setting ini file path is necessary when MissingFileWhenLoadingHandling is set to DoNotLoad or CreateWithDefaultValues. Library needs it to determine if file is missing.
+IniFilePath is necessary when MissingFileWhenLoadingHandling is set to DoNotLoad or CreateWithDefaultValues. Library needs it to determine if file is missing even if you are using custom IIniParser.
 
 ## EnumerableEntitySeparator 
 You can specify IEnumerable separator. If '*' is set and given configuration model
