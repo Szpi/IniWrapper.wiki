@@ -15,5 +15,5 @@ var iniWrapper = iniWrapperFactory.CreateWithDefaultIniParser(x =>
 iniWrapper.LoadConfiguration<TestConfiguration>();
 iniWrapper.SaveConfiguration(new TestConfiguration());
 ```
-If you found any bug or come with idea  how to make this library better feel free to raise an issue.
+If you find any bug or come up with an idea how to make this library better, feel free to raise an issue.
 
