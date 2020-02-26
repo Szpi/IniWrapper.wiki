@@ -1,0 +1,1 @@
+For more information please go to [IniContext paragraph](https://github.com/Szpi/IniWrapper/wiki/Custom-Converter#information-in-inicontext).
